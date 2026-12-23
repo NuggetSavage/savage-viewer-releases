@@ -20,6 +20,10 @@ Plain text (no bold, no list, no image). An empty line starts a paragraph.
 
 # Savage Viewer news
 
+## 2026-12-23 — Savage 0.12.1: snow on avatars and Director scene files
+Snow on avatars is softer and has depth, and the Weather window has an Amount slider for it (0% turns it off). It no longer lands inside hoods, collars or sleeves, and on the upper body it settles only on the outer layer (the hood, not the hair under it). Director scene files keep more of the scene: a check before saving lists what can't go in the file, a report after loading lists what came in, and new Beta options let you teleport to the scene's region and choose who "my avatar" means. Scene files saved in 0.12.1 need 0.12.1 or later to open.
+[Release page](https://github.com/NuggetSavage/savage-viewer-releases/releases/tag/v0.12.1)
+
 ## 2026-12-08 — Savage 0.12.0: weather, snow and 90 updates
 Rain and snow can now be coloured, with ready-made presets (Blood rain, Ash, Acid rain, Dust storm, Autumn) and your own saved presets in the Weather window. Wind can blow leaves, paper and tumbleweeds. Snow on the ground gets deeper, with fresh powder, drifts and footprints, and costs about half as much to draw. Snow on avatars has a new look: it stays where the body faced the sky and slides off when it turns away. All weather extras are off until you turn them on.
 [Release page](https://github.com/NuggetSavage/savage-viewer-releases/releases/tag/v0.12.0)

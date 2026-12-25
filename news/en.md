@@ -7,12 +7,29 @@ a change there shows for everybody at the next launch, with no new version.
 The copy in the private source repository is compiled into the viewer and
 shows until the first download.
 
-One news item = one "##" heading, newest first:
+One news item = one "##" heading, newest first. Under it a changelog, in this
+order, leaving out an empty section:
 
-## 2026-10-08 — Title of the news item
-Plain text (no bold, no list, no image). An empty line starts a paragraph.
-[Read more](https://example.org/optional-link)
+## 2026-10-08 — Savage 0.0.0
 
+New
+
+- Feature name (Beta): one short fact. Where to find it.
+
+- Another feature: one short fact.
+
+Fixed
+
+- What was wrong, in a few words
+
+[Release page](https://example.org/optional-link)
+
+- "New", "Changed" and "Fixed" stand alone on their line, WITHOUT "###", and
+  an empty line stands between all lines. Viewers 0.12.1 to 0.15.0 read this
+  same file: they drop "###" lines and join lines that have no empty line
+  between them. No ** either: they show the stars. From 0.16.0 the viewer
+  draws the sub-headings, the bullets and the name before the colon itself.
+- Written like a changelog, not like a conversation: no "you", no "your".
 - Date YYYY-MM-DD, then "—". Title under 120 characters, text under 600.
 - One https:// link per item, optional. At most 20 items show.
 - One file for every language: Savage has no fr.md or ja.md.
@@ -20,8 +37,30 @@ Plain text (no bold, no list, no image). An empty line starts a paragraph.
 
 # Savage Viewer news
 
-## 2026-12-24 — Savage 0.13.0: one Import window and a smoother map
-Upload meshes, sounds, textures and animations from one Import window, and see the price before you pay. The Appearance editors have a Reset button. The World map moves more smoothly. Fixed: resizing a copied object no longer changes the original, and some photos no longer save as black. New Beta options stay off until you turn them on.
+## 2026-12-24 — Savage 0.13.0
+
+New
+
+- Import window: textures, sounds, meshes and animations in one place. Build > Import.
+
+- Appearance editors: Reset button.
+
+- World map: scale bar and smoother movement.
+
+- Sectors and Region borders (Beta): two map layers. World map legend.
+
+- Fade objects in and out (Beta): at the draw distance. Preferences > Graphics.
+
+Fixed
+
+- Resizing a copied object no longer changes the original
+
+- Photos no longer save as black
+
+- Reflections no longer sparkle on polished surfaces
+
+- Far avatars stay whole while the camera moves
+
 [Release page](https://github.com/NuggetSavage/savage-viewer-releases/releases/tag/v0.13.0)
 
 ## 2026-12-23 — Savage 0.12.1: snow on avatars and Director scene files

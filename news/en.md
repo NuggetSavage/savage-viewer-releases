@@ -20,6 +20,10 @@ Plain text (no bold, no list, no image). An empty line starts a paragraph.
 
 # Savage Viewer news
 
+## 2026-12-24 — Savage 0.13.0: one Import window and a smoother map
+Upload meshes, sounds, textures and animations from one Import window, and see the price before you pay. The Appearance editors have a Reset button. The World map moves more smoothly. Fixed: resizing a copied object no longer changes the original, and some photos no longer save as black. New Beta options stay off until you turn them on.
+[Release page](https://github.com/NuggetSavage/savage-viewer-releases/releases/tag/v0.13.0)
+
 ## 2026-12-23 — Savage 0.12.1: snow on avatars and Director scene files
 Snow on avatars is softer and has depth, and the Weather window has an Amount slider for it (0% turns it off). It no longer lands inside hoods, collars or sleeves, and on the upper body it settles only on the outer layer (the hood, not the hair under it). Director scene files keep more of the scene: a check before saving lists what can't go in the file, a report after loading lists what came in, and new Beta options let you teleport to the scene's region and choose who "my avatar" means. Scene files saved in 0.12.1 need 0.12.1 or later to open.
 [Release page](https://github.com/NuggetSavage/savage-viewer-releases/releases/tag/v0.12.1)

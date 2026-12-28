@@ -37,6 +37,40 @@ Fixed
 
 # Savage Viewer news
 
+## 2026-12-27 — Savage 0.16.0
+
+New
+
+- Hair motion (Beta): does not work with most hair yet. Me menu.
+
+- Jewelry swing (Beta): earrings and necklaces sway. Me menu.
+
+- Sparkle (Beta): shiny jewelry glints. Preferences > Graphics.
+
+- Outfit compare (Beta): several looks in a row. Me menu.
+
+- Shape blend (Beta): mix two shapes. Shape editor.
+
+- Auto camera (Beta). Preferences > Camera.
+
+- Packing preview (Beta). Preferences > Build.
+
+- Filing rules (Beta). Contents menu.
+
+- New login page (Beta): switch at top right.
+
+Changed
+
+- Snow on avatars: a raised layer
+
+Fixed
+
+- Snow on avatars under trees
+
+- Camera page: Apply and Discard
+
+[Release page](https://github.com/NuggetSavage/savage-viewer-releases/releases/tag/v0.16.0)
+
 ## 2026-12-24 — Savage 0.13.0
 
 New

@@ -37,6 +37,30 @@ Fixed
 
 # Savage Viewer news
 
+## 2026-12-28 — Savage 0.17.0
+
+New
+
+- Top-down view (Beta): camera from above, roof hidden, click to walk. World menu.
+
+- Search everything (Beta): one box for items, friends, places and settings. Ctrl+Shift+P.
+
+- Raised snow (Beta): snow about 3 cm thick. Savage Weather window.
+
+Changed
+
+- Logo: two crescents joined by a star
+
+- Snow on avatars (Beta): clumps and loose flakes
+
+Fixed
+
+- Hair motion (Beta): buns and more kinds of hair move, and Drag to pull works
+
+- Clothing motion (Beta): Add item works
+
+[Release page](https://github.com/NuggetSavage/savage-viewer-releases/releases/tag/v0.17.0)
+
 ## 2026-12-27 — Savage 0.16.0
 
 New
